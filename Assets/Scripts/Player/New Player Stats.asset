@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ca560cf13099494c9f5763b8427ce8a, type: 3}
+  m_Name: New Player Stats
+  m_EditorClassIdentifier: 
+  _maxSpeed: 10
+  _accelerationSpeed: 90
+  _groundDecelerationSpeed: 70
+  _airDecelerationSpeed: 40
+  _jumpPower: 21
+  _groundForce: 2
+  _fallDownForce: 60
+  _fastFallingModifier: 2
+  _maxFallSpeed: 20
+  _coyoteTimeThreshold: 0.1
+  _jumpBufferThreshold: 0.1
+  _apexTimeThreshold: 0.1
+  _apexSpeedModifier: 1.1
+  _doubleJumpEnable: 1
+  _secondJumpPower: 21
+  _dashEnable: 1
+  _dashPower: 25
+  _dashTime: 0.2
+  _dashGroundCooldown: 1
+  _dashDecelerationThreshold: 0.3
+  _wallSlideEnable: 1
+  _wallMaxFallSpeed: 7
+  _wallJumpHorizontalPower: 26
+  _wallJumpVerticalPower: 21
+  _wallJumpBufferThreshold: 0.2
